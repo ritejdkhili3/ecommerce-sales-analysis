@@ -78,34 +78,34 @@
   },
   "rfm": {
     "Champions": {
-      "clients": 1095,
-      "part_clients": 0.257,
-      "part_ca": 0.656
+      "clients": 1186,
+      "part_clients": 0.278,
+      "part_ca": 0.667
     },
     "Fidèles": {
-      "clients": 830,
-      "part_clients": 0.195,
-      "part_ca": 0.161
-    },
-    "Perdus": {
-      "clients": 1073,
-      "part_clients": 0.252,
-      "part_ca": 0.062
-    },
-    "À risque (bons clients qui s'éloignent)": {
-      "clients": 303,
-      "part_clients": 0.071,
-      "part_ca": 0.059
+      "clients": 740,
+      "part_clients": 0.174,
+      "part_ca": 0.149
     },
     "À développer": {
-      "clients": 626,
-      "part_clients": 0.147,
-      "part_ca": 0.047
+      "clients": 809,
+      "part_clients": 0.19,
+      "part_ca": 0.073
+    },
+    "Perdus": {
+      "clients": 1074,
+      "part_clients": 0.252,
+      "part_ca": 0.059
+    },
+    "À risque (bons clients qui s'éloignent)": {
+      "clients": 201,
+      "part_clients": 0.047,
+      "part_ca": 0.043
     },
     "Nouveaux / prometteurs": {
-      "clients": 334,
-      "part_clients": 0.078,
-      "part_ca": 0.016
+      "clients": 251,
+      "part_clients": 0.059,
+      "part_ca": 0.009
     }
   },
   "taux_annulation_valeur": 0.036,
@@ -157,8 +157,8 @@
       "lift": 42.9
     },
     {
-      "a": "PINK  SPOTTY CUP",
-      "b": "BLUE  SPOTTY CUP",
+      "a": "PINK  POLKADOT CUP",
+      "b": "BLUE POLKADOT CUP",
       "ensemble": 208,
       "support": 0.0105,
       "confiance_a_vers_b": 0.678,
