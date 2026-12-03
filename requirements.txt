@@ -1,0 +1,7 @@
+duckdb>=1.1
+pandas>=2.2
+pyarrow
+openpyxl
+requests
+matplotlib
+pytest

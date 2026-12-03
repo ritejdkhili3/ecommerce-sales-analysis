@@ -1,0 +1,187 @@
+{
+  "qualite": {
+    "lignes_brutes": 1067371,
+    "doublons_exacts": 34335,
+    "lignes_ventes_propres": 1003213,
+    "part_lignes_sans_client": 0.226,
+    "part_ca_sans_client": 0.131
+  },
+  "kpi": [
+    {
+      "periode": "déc. 2009 - nov. 2010",
+      "chiffre_affaires": 9395855.0,
+      "commandes": 19743,
+      "panier_moyen": 475.9,
+      "clients_identifies": 4239
+    },
+    {
+      "periode": "déc. 2010 - nov. 2011",
+      "chiffre_affaires": 9632333.0,
+      "commandes": 18957,
+      "panier_moyen": 508.1,
+      "clients_identifies": 4293
+    }
+  ],
+  "evolution": {
+    "chiffre_affaires": 0.025,
+    "commandes": -0.04,
+    "panier_moyen": 0.068,
+    "clients_identifies": 0.013
+  },
+  "mois_record": "2011-11",
+  "part_ca_sept_nov": 0.372,
+  "pays": {
+    "nb": 43,
+    "part_royaume_uni": 0.855,
+    "top5_hors_ru": [
+      {
+        "pays": "EIRE",
+        "part": 0.032
+      },
+      {
+        "pays": "Netherlands",
+        "part": 0.028
+      },
+      {
+        "pays": "Germany",
+        "part": 0.02
+      },
+      {
+        "pays": "France",
+        "part": 0.016
+      },
+      {
+        "pays": "Australia",
+        "part": 0.009
+      }
+    ]
+  },
+  "pareto_clients": {
+    "nb": 5852,
+    "part_ca_top_20pct": 0.772
+  },
+  "pareto_produits": {
+    "nb": 4877,
+    "part_ca_top_20pct": 0.786
+  },
+  "retention_moyenne": {
+    "M+1": 0.21,
+    "M+3": 0.217,
+    "M+6": 0.179,
+    "M+12": 0.183
+  },
+  "retention_cohorte_dec_2009": {
+    "M+1": 0.35,
+    "M+3": 0.425,
+    "M+6": 0.376,
+    "M+12": 0.376
+  },
+  "rfm": {
+    "Champions": {
+      "clients": 1095,
+      "part_clients": 0.257,
+      "part_ca": 0.656
+    },
+    "Fidèles": {
+      "clients": 830,
+      "part_clients": 0.195,
+      "part_ca": 0.161
+    },
+    "Perdus": {
+      "clients": 1073,
+      "part_clients": 0.252,
+      "part_ca": 0.062
+    },
+    "À risque (bons clients qui s'éloignent)": {
+      "clients": 303,
+      "part_clients": 0.071,
+      "part_ca": 0.059
+    },
+    "À développer": {
+      "clients": 626,
+      "part_clients": 0.147,
+      "part_ca": 0.047
+    },
+    "Nouveaux / prometteurs": {
+      "clients": 334,
+      "part_clients": 0.078,
+      "part_ca": 0.016
+    }
+  },
+  "taux_annulation_valeur": 0.036,
+  "produits_plus_annules": [
+    {
+      "produit": "PAPER CRAFT , LITTLE BIRDIE",
+      "taux": 1.0
+    },
+    {
+      "produit": "MEDIUM CERAMIC TOP STORAGE JAR",
+      "taux": 0.955
+    },
+    {
+      "produit": "ARMY CAMO WRAPPING TAPE",
+      "taux": 0.49
+    },
+    {
+      "produit": "WHITE BIRD GARDEN DESIGN MUG",
+      "taux": 0.49
+    },
+    {
+      "produit": "BLUE BREAKFAST CUP AND SAUCER",
+      "taux": 0.49
+    }
+  ],
+  "paires_produits": [
+    {
+      "a": "REGENCY TEA PLATE GREEN",
+      "b": "REGENCY TEA PLATE PINK",
+      "ensemble": 278,
+      "support": 0.0141,
+      "confiance_a_vers_b": 0.73,
+      "lift": 47.3
+    },
+    {
+      "a": "REGENCY SUGAR BOWL GREEN",
+      "b": "REGENCY MILK JUG PINK",
+      "ensemble": 243,
+      "support": 0.0123,
+      "confiance_a_vers_b": 0.755,
+      "lift": 45.4
+    },
+    {
+      "a": "JAM JAR WITH PINK LID",
+      "b": "JAM JAR WITH GREEN LID",
+      "ensemble": 228,
+      "support": 0.0115,
+      "confiance_a_vers_b": 0.667,
+      "lift": 42.9
+    },
+    {
+      "a": "PINK  SPOTTY CUP",
+      "b": "BLUE  SPOTTY CUP",
+      "ensemble": 208,
+      "support": 0.0105,
+      "confiance_a_vers_b": 0.678,
+      "lift": 41.2
+    },
+    {
+      "a": "REGENCY TEA PLATE ROSES",
+      "b": "REGENCY TEA PLATE PINK",
+      "ensemble": 269,
+      "support": 0.0136,
+      "confiance_a_vers_b": 0.604,
+      "lift": 39.2
+    }
+  ],
+  "jours_de_vente": [
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday",
+    "Sunday"
+  ],
+  "heure_pic": 12,
+  "part_ca_clients_existants_an2": 0.912
+}
